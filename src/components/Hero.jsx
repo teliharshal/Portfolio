@@ -531,7 +531,7 @@ function Hero() {
             Available for professional opportunities
           </span>
           <h1>
-            Hi, I’m Harshal. I build reliable software, from Java backends to
+            Hi, I’m Harshal. I build reliable software, from Java backend to
             clean interfaces.
           </h1>
           <div className="cta">
